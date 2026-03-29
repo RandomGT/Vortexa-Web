@@ -1,0 +1,330 @@
+.page {
+  --color-text-h1: #101828;
+  --color-text-placeholder: #b1b8c6;
+  --color-field-bg: #f3f5f7;
+  --color-text-secondary: #6a7282;
+  --color-link: #277dff;
+  --color-btn: #101828;
+  --font-sans: 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', system-ui,
+    sans-serif;
+
+  display: flex;
+  min-height: 100vh;
+  width: 100%;
+  align-items: stretch;
+  background: #fff;
+  font-family: var(--font-sans);
+}
+
+.left {
+  flex: 1 1 50%;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.leftInner {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  width: min(360px, calc(100vw - 48px));
+  margin-left: clamp(24px, 12vw, 180px);
+  padding-bottom: 24px;
+}
+
+.logoRow {
+  display: flex;
+  align-items: center;
+  gap: 0;
+}
+
+.logoMark {
+  display: block;
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  object-fit: contain;
+}
+
+.logoWordmark {
+  display: block;
+  height: 20px;
+  width: auto;
+  margin-left: 4px;
+  object-fit: contain;
+}
+
+.formBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  width: 100%;
+}
+
+.title {
+  margin: 0;
+  font-size: clamp(28px, 4vw, 36px);
+  font-weight: 600;
+  color: var(--color-text-h1);
+  line-height: normal;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 100%;
+}
+
+.fields {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 100%;
+}
+
+.visuallyHidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.input {
+  width: 100%;
+  border: none;
+  background: transparent;
+  font: inherit;
+  font-size: 16px;
+  font-weight: 400;
+  color: #242424;
+  line-height: normal;
+  outline: none;
+}
+
+.input::placeholder {
+  color: var(--color-text-placeholder);
+}
+
+.passwordWrap {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: var(--color-field-bg);
+  border-radius: 30px;
+  padding: 13px 20px;
+}
+
+.passwordWrap .input {
+  flex: 1 1 auto;
+  min-width: 0;
+  padding: 0;
+}
+
+.field:not(:has(.passwordWrap)) .input {
+  background: var(--color-field-bg);
+  border-radius: 30px;
+  padding: 13px 20px;
+}
+
+.togglePw {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+.togglePw img {
+  display: block;
+  width: 24px;
+  height: 24px;
+}
+
+.forgotRow {
+  display: flex;
+  justify-content: flex-end;
+  width: 100%;
+}
+
+.linkMuted {
+  border: none;
+  background: none;
+  padding: 0;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--color-text-secondary);
+  cursor: pointer;
+  text-align: right;
+}
+
+.linkMuted:hover {
+  text-decoration: underline;
+}
+
+.submit {
+  width: 100%;
+  border: none;
+  border-radius: 30px;
+  padding: 14px 24px;
+  background: var(--color-btn);
+  color: #fff;
+  font: inherit;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  line-height: normal;
+}
+
+.submit:hover {
+  filter: brightness(1.06);
+}
+
+.submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.registerRow {
+  margin: 0;
+  text-align: center;
+  font-size: 16px;
+  font-weight: 400;
+  color: var(--color-text-secondary);
+  line-height: normal;
+}
+
+.registerMuted {
+  margin-right: 0;
+}
+
+.linkAccent {
+  border: none;
+  background: none;
+  padding: 0;
+  font: inherit;
+  font-size: 16px;
+  font-weight: 400;
+  color: var(--color-link);
+  cursor: pointer;
+}
+
+.linkAccent:hover {
+  text-decoration: underline;
+}
+
+.fieldError {
+  margin: 0;
+  font-size: 14px;
+  color: #dc2626;
+  padding-left: 20px;
+}
+
+/* 注册成功（Figma 352:26341） */
+.registerSuccess {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  padding-top: 24px;
+  gap: 64px;
+}
+
+.registerSuccessHero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.registerSuccessIcon {
+  display: block;
+  width: 80px;
+  height: 80px;
+  flex-shrink: 0;
+  object-fit: contain;
+}
+
+.registerSuccessCaption {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--color-text-h1);
+  line-height: normal;
+  text-align: center;
+}
+
+/* 右侧面板 */
+.right {
+  flex: 1 1 50%;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  padding: 32px;
+  border-radius: 0 80px 80px 0;
+  overflow: hidden;
+}
+
+.rightCard {
+  width: min(656px, 100%);
+  max-height: min(896px, calc(100vh - 64px));
+  aspect-ratio: 656 / 896;
+  border-radius: 32px;
+  overflow: hidden;
+  background: #000;
+}
+
+.rightImage {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+@media (max-width: 900px) {
+  .page {
+    flex-direction: column;
+  }
+
+  .left {
+    flex: 0 0 auto;
+    padding-top: 40px;
+    justify-content: center;
+  }
+
+  .leftInner {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .right {
+    flex: 1 1 auto;
+    border-radius: 32px 32px 0 0;
+    min-height: 280px;
+    padding: 24px 16px 32px;
+  }
+
+  .rightCard {
+    max-height: 420px;
+    aspect-ratio: 4 / 5;
+  }
+}

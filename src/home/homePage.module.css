@@ -1,0 +1,176 @@
+.shell {
+  display: flex;
+  min-height: 100vh;
+  background: #f8f9fa;
+}
+
+.sidebar {
+  width: 280px;
+  flex-shrink: 0;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.sidebarInner {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding-top: 32px;
+  width: 100%;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  padding-left: 24px;
+  padding-right: 20px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logoMark {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  display: block;
+}
+
+.logoWordmark {
+  height: 19.2px;
+  width: auto;
+  display: block;
+}
+
+.searchRow {
+  display: flex;
+  align-items: center;
+  padding: 6px 24px 8px;
+}
+
+.searchField {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 14px;
+  background: #f8f9fa;
+  border-radius: 12px;
+  border: none;
+}
+
+.searchIcon {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+}
+
+.searchInput {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  background: transparent;
+  font-family: 'PingFang SC', 'PingFang TC', 'Microsoft YaHei', sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  color: #101828;
+  outline: none;
+}
+
+.searchInput::placeholder {
+  color: #b2b3bd;
+}
+
+.navList {
+  list-style: none;
+  margin: 0;
+  padding: 0 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.navItem {
+  margin: 0;
+}
+
+.navButton {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  cursor: pointer;
+  text-align: left;
+  font-family: 'PingFang SC', 'PingFang TC', 'Microsoft YaHei', sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  color: #101828;
+  gap: 12px;
+  box-sizing: border-box;
+}
+
+.navButton:hover {
+  background: rgba(39, 125, 255, 0.06);
+}
+
+.navButtonActive {
+  color: #277dff;
+}
+
+.navIcon {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: inherit;
+}
+
+.navIcon svg {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  display: block;
+  overflow: visible;
+}
+
+.divider {
+  width: 100%;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  list-style: none;
+}
+
+.dividerLine {
+  display: block;
+  width: 100%;
+  height: 1px;
+  background: #eaecf0;
+}
+
+.main {
+  flex: 1;
+  min-width: 0;
+  padding: 32px 40px;
+}
+
+.mainPlaceholder {
+  margin: 0;
+  font-family: 'PingFang SC', 'PingFang TC', 'Microsoft YaHei', sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  color: #101828;
+}
